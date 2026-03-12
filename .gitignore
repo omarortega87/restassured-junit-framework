@@ -1,0 +1,29 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.next
+pom.xml.bak
+pom.xml.versionsMerge
+pom.xml.versionsBackup
+# Maven Wrapper
+.mvn/wrapper/maven-wrapper.jar
+.mvn/jvm.config
+# Environment variables and secrets
+.env
+application.properties
+application.yml
+*.log
+log/
+# Eclipse
+.project
+.classpath
+.settings/
+# IntelliJ IDEA
+.idea/
+*.iml
+# VS Code
+.vscode/
+# OS specific files
+.DS_Store
+Thumbs.db
+
